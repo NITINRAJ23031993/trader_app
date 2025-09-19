@@ -1,0 +1,19 @@
+mode: "backtest"   # options: backtest, paper, live
+symbol: "XAUUSD"
+timeframe: "1d"
+start_date: "2010-01-01"
+end_date: ""
+initial_cash: 10000
+risk_per_trade_pct: 0.5
+max_daily_loss_pct: 2.0
+max_drawdown_pct: 10.0
+lot_size: 0.01
+mt5:
+  path: "C:/Program Files/MetaTrader 5/terminal64.exe"
+  login: 0
+  password: ""
+  server: ""
+telegram:
+  bot_token: ""
+  chat_id: ""
+mlflow_tracking_uri: ""
